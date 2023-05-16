@@ -19,7 +19,7 @@ The project was written in Java, Spring Framework and Maven. This project did no
 
 This project was fully implemented using [OOP](https://github.com/AlexandreBartie/TEILUR-Challenge-ParserLog/wiki/About-the-Project-Design) approaches and clean code.
 
-The Unit Test was created applying the Xunit library.
+The [Unit Test](https://github.com/AlexandreBartie/TEILUR-api-request-challenge/wiki/About-Unit-Testing) was created applying the Xunit library.
 
 # Complete Java Server API
 
