@@ -1,9 +1,9 @@
-Technical Challenge
+## Technical Challenge
 This is project was created to solve a TEILUR technical test.
 
 The goal is to access an API server called DUMMY-JSON and implement different interfaces to request and manipulate data information according to the specifications of this challenge.
 
-Needs to Do
+## Needs to Do
 
 * Create a script that prints a report (grouped information) for each match and a player ranking
 
