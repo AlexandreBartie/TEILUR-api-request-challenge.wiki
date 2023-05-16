@@ -1,9 +1,9 @@
-## Technical Challenge
+# Technical Challenge
 This is project was created to solve a TEILUR technical test.
 
 The goal is to access an API server called DUMMY-JSON and implement different interfaces to request and manipulate data information according to the specifications of this challenge.
 
-## Need to Do
+# Need to Do
 
 * Complete implementation of 3 interfaces called ProductService, CartService and UserService for requesting data via server API.
 
@@ -13,7 +13,7 @@ The goal is to access an API server called DUMMY-JSON and implement different in
 > 1. public abstract Cart getCartWithLowestTotal();
 > 1. public abstract List<Product> addProductImagesToUserCart(Integer userId);
 
-## Tecnologies and Tools involved
+# Tecnologies and Tools involved
 
 The project was written in Java, Spring Framework and Maven. This project did not involve creating an API, just requesting its access.
 
@@ -23,7 +23,7 @@ The Unit Test was created applying the Xunit library.
 
 ![Screenshot (62)](https://github.com/AlexandreBartie/TEILUR-api-request-challenge/assets/56951490/e493883a-4061-411f-99cc-869d4af1b202)
 
-## Complete Java Server API
+# Complete Java Server API
 
 If you are interested in seeing how it is possible to create a complete API-Server using Java, Spring Framework, DataBase, Docker, Springdoc, Hateoas, Mapper, FasterXML, Auth0, Rest-Assured, Mockito, I have a complete Java project in my repository created by me for Java code training and API architecture.
 
