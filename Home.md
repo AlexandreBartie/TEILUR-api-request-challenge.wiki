@@ -3,7 +3,7 @@ This is project was created to solve a TEILUR technical test.
 
 The goal is to access an API server called DUMMY-JSON and implement different interfaces to request and manipulate data information according to the specifications of this challenge.
 
-### Need to Do
+## Need to Do
 
 * Complete implementation of 3 interfaces called ProductService, CartService and UserService for requesting data via server API.
 
@@ -20,5 +20,7 @@ The project was written in Java, Spring Framework and Maven. This project did no
 This project was fully implemented using [OOP](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Project-Design) approaches and clean code.
 
 The [Unit Test](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Unit-Testing) was created applying the Xunit library.
+
+## Complete Java Server API project
 
 If you are interested in seeing how it is possible to create a complete API-Server using Java, Spring Framework, DataBase, Docker, Springdoc, Hateoas, Mapper, FasterXML, Auth0, Rest-Assured, Mockito I have a complete Java project in my repository created by me for Java code training and API architecture.
