@@ -1,9 +1,9 @@
 Technical Challenge
-This is project was created to solve a CLOUDWALK technical test.
+This is project was created to solve a TEILUR technical test.
 
-The propose is to read the file, organize the information and format the data output according to the specifications of this challenge.
+The goal is to access an API server called DUMMY-JSON and implement different interfaces to request and manipulate data information according to the specifications of this challenge.
 
-Main Target
+Needs to Do
 
 * Create a script that prints a report (grouped information) for each match and a player ranking
 
