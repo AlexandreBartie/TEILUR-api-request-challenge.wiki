@@ -31,8 +31,8 @@ If you are interested in seeing how it is possible to create a complete API-Serv
 
 # Project Information
 
-[About Alexandre Bartie](https://github.com/AlexandreBartie/TEILUR-Challenge-ParserLog/wiki/About-Alexandre-Bartie)
+[About Alexandre Bartie](https://github.com/AlexandreBartie/TEILUR-api-request-challenge/wiki/About-Alexandre-Bartie)
 
-[About Project Design](https://github.com/AlexandreBartie/TEILUR-Challenge-ParserLog/wiki/About-the-Project-Design)
+[About Project Design](https://github.com/AlexandreBartie/TEILUR-api-request-challenge/wiki/About-the-Project-Design)
 
-[About Unit Testing](https://github.com/AlexandreBartie/TEILUR-Challenge-ParserLog/wiki/About-Unit-Testing)
+[About Unit Testing](https://github.com/AlexandreBartie/TEILUR-api-request-challenge/wiki/About-Unit-Testing)
