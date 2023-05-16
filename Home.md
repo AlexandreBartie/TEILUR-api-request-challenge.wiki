@@ -17,7 +17,7 @@ The goal is to access an API server called DUMMY-JSON and implement different in
 
 The project was written in Java, Spring Framework and Maven. This project did not involve creating an API, just requesting its access.
 
-This project was fully implemented using [OOP](https://github.com/AlexandreBartie/TEILUR-Challenge-ParserLog/wiki/About-the-Project-Design) approaches and clean code.
+This project was fully implemented using [OOP](https://github.com/AlexandreBartie/TEILUR-api-request-challenge/wiki/About-the-Project-Design) approaches and clean code.
 
 The [Unit Test](https://github.com/AlexandreBartie/TEILUR-api-request-challenge/wiki/About-Unit-Testing) was created applying the Xunit library.
 
