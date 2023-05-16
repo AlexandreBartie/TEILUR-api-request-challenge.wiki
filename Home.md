@@ -17,11 +17,9 @@ The goal is to access an API server called DUMMY-JSON and implement different in
 
 The project was written in Java, Spring Framework and Maven. This project did not involve creating an API, just requesting its access.
 
-This project was fully implemented using [OOP](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Project-Design) approaches and clean code.
+This project was fully implemented using [OOP](https://github.com/AlexandreBartie/TEILUR-Challenge-ParserLog/wiki/About-the-Project-Design) approaches and clean code.
 
 The Unit Test was created applying the Xunit library.
-
-![Screenshot (62)](https://github.com/AlexandreBartie/TEILUR-api-request-challenge/assets/56951490/e493883a-4061-411f-99cc-869d4af1b202)
 
 # Complete Java Server API
 
@@ -29,16 +27,12 @@ If you are interested in seeing how it is possible to create a complete API-Serv
 
 [Click here to access this project in my repository.](https://github.com/AlexandreBartie/backend-api-spring-java)
 
-> The [Unit Test](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Unit-Testing) was created applying the Xunit library.
+> The [Unit Test](https://github.com/AlexandreBartie/TEILUR-Challenge-ParserLog/wiki/About-Unit-Testing) was created applying the Xunit library.
 
 # Project Information
 
-[About Alexandre Bartie](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Alexandre-Bartie)
+[About Alexandre Bartie](https://github.com/AlexandreBartie/TEILUR-Challenge-ParserLog/wiki/About-Alexandre-Bartie)
 
-[About Project Design](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Project-Design)
+[About Project Design](https://github.com/AlexandreBartie/TEILUR-Challenge-ParserLog/wiki/About-the-Project-Design)
 
-[About Extra Challenge](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Extra-Challenge)
-
-[About Unit Testing](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Unit-Testing)
-
-[About Parser Views](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Parser-Views)
+[About Unit Testing](https://github.com/AlexandreBartie/TEILUR-Challenge-ParserLog/wiki/About-Unit-Testing)
