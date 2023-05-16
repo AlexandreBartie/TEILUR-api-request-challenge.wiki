@@ -19,7 +19,10 @@ The project was written in Java, Spring Framework and Maven. This project did no
 
 This project was fully implemented using [OOP](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Project-Design) approaches and clean code.
 
-The [Unit Test](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Unit-Testing) was created applying the Xunit library.
+The Unit Test was created applying the Xunit library.
+
+![Screenshot (62)](https://github.com/AlexandreBartie/TEILUR-api-request-challenge/assets/56951490/e493883a-4061-411f-99cc-869d4af1b202)
+
 
 ## Complete Java Server API
 
